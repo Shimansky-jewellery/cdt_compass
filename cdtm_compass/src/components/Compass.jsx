@@ -2,16 +2,17 @@ import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import "./Compass.css";
 
+//floor buttons 
 const FLOORS = [
   { id: 0, label: "Ground" },
   { id: 1, label: "Level 1" },
   { id: 2, label: "Level 2" },
 ];
-
+//destination coordinates
 const DESTINATION = {
   name: "Cape Town Diamond Museum",
-  lat: -33.907129,
-  lng: 18.4202843,
+  lat: -33.90692785883697,
+  lng: 18.422263726734457,
   floor: 1,
 };
 
